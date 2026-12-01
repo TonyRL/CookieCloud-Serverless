@@ -19,7 +19,7 @@
     },
     "dependencies": {
         "crypto-js": "^4.2.0",
-        "hono": "^4.13.16",
+        "hono": "^4.13.23",
         "pako": "^3.0.3"
     },
     "devDependencies": {
