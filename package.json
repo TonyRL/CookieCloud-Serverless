@@ -23,7 +23,7 @@
         "pako": "^3.0.3"
     },
     "devDependencies": {
-        "@cloudflare/vitest-plugin": "^1.10.0",
+        "@cloudflare/vitest-plugin": "^1.13.2",
         "@cloudflare/workers-types": "^5.20261225.1",
         "@types/crypto-js": "^4.2.2",
         "@types/pako": "^3.0.0",
