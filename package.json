@@ -30,7 +30,7 @@
         "@vitest/coverage-istanbul": "^5.1.0",
         "oxfmt": "^0.80.0",
         "oxlint": "^1.100.0",
-        "oxlint-tsgolint": "^7.0.2009",
+        "oxlint-tsgolint": "^7.1.2000",
         "typescript": "^7.1.2",
         "vitest": "^5.1.0",
         "wrangler": "^4.169.0"
